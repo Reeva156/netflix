@@ -1,0 +1,462 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+  color: white;
+}
+
+nav {
+  background-image: url(netflixx.jpg);
+  background-repeat: no-repeat;
+  height: 700px;
+  top: 0px;
+  display: flex;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  position: fixed;
+  justify-content: space-between;
+  z-index: 1;
+  align-items: center;
+  left: 50px;
+  right: 150px;
+  top: 10px;
+}
+
+.nav-title {
+  /* display: flex; */
+  top: 0;
+  margin: 0 0 0 50px;
+  background-color: transparent;
+}
+.nav-title img {
+  width: 200px;
+  height: 70px;
+}
+.options {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.language {
+  display: flex;
+  position: relative;
+  gap: 20px;
+  align-items: center;
+}
+
+.language select {
+  background-color: transparent;
+  color: white;
+  padding: 5px 15px 5px 25px;
+}
+
+.language option {
+  color: black;
+}
+
+.language img {
+  position: absolute;
+  padding: 0 0 0 5px;
+}
+
+.sign button {
+  padding: 5px 15px 5px 15px;
+  background-color: red;
+  color: white;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 3px;
+}
+
+.navbar-title {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  flex-direction: column;
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.heading h1 {
+  font-size: 60px;
+  word-spacing: 2px;
+  letter-spacing: 1px;
+}
+
+.heading h3 {
+  font-size: 20px;
+  letter-spacing: 1px;
+  line-height: 40px;
+}
+
+.heading h5 {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.896);
+  letter-spacing: 1px;
+  line-height: 40px;
+}
+
+.title-fillup {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.title-fillup input {
+  padding: 13px 200px 13px 7px;
+  background-color: rgba(0, 0, 0, 0.337);
+  color: rgba(255, 255, 255, 0.928);
+  border: 0.5px groove rgb(112, 110, 110);
+}
+
+.started {
+  align-items: center;
+  display: flex;
+}
+
+.started button {
+  padding: 13px 35px 13px 20px;
+  background-color: red;
+  color: rgba(255, 255, 255, 0.893);
+  border: none;
+  font-size: 16px;
+  position: relative;
+  border-radius: 3px;
+}
+
+.started img {
+  position: absolute;
+  margin-left: 100px;
+}
+
+.title {
+  margin: 50px 0 0 80px;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 12px;
+}
+
+.movies {
+  margin: 10px 0 0 90px;
+  color: rgba(255, 255, 255, 0.95);
+  display: flex;
+  gap: 40px;
+}
+
+.chavva {
+  display: flex;
+  position: relative;
+}
+.chavva img {
+  border-radius: 5px;
+  width: 290px;
+  height: 450px;
+}
+
+#num1 {
+  top: 350px;
+  left: -40px;
+  display: flex;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  opacity: 0.9;
+}
+
+.jwewl {
+  display: flex;
+  position: relative;
+}
+.jwewl img {
+  border-radius: 5px;
+  width: 350px;
+  height: 450px;
+}
+
+#num2 {
+  top: 350px;
+  left: -40px;
+  display: flex;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  opacity: 0.9;
+}
+
+.deva {
+  display: flex;
+  position: relative;
+}
+.deva img {
+  border-radius: 5px;
+  width: 350px;
+  height: 450px;
+}
+
+#num3 {
+  top: 350px;
+  left: -40px;
+  display: flex;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  opacity: 0.9;
+}
+
+.pushpa {
+  display: flex;
+  position: relative;
+}
+.pushpa img {
+  border-radius: 5px;
+  width: 350px;
+  height: 450px;
+}
+
+#num4 {
+  top: 350px;
+  left: -40px;
+  display: flex;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  opacity: 0.9;
+}
+.court {
+  display: flex;
+  position: relative;
+}
+.court img {
+  border-radius: 5px;
+  width: 300px;
+  height: 450px;
+}
+
+#num5 {
+  top: 350px;
+  left: -40px;
+  display: flex;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  opacity: 0.9;
+}
+
+.reasons {
+  display: flex;
+  /* align-items: center; */
+  /* justify-content: center; */
+  color: white;
+  gap: 20px;
+  padding: 20px 40px 0px 90px;
+}
+
+.enjoy {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 450px;
+  height: 220px;
+  background-image: conic-gradient(
+    from 100deg at 100% -10%,
+    rgba(40, 22, 39, 0.992),
+    rgb(57, 25, 70),
+    rgb(34, 32, 175),
+    rgb(34, 32, 175)
+  );
+}
+
+.enjoy h1 {
+  font-size: 25px;
+  padding: 20px 0px 10px 20px;
+}
+
+.enjoy p {
+  font-size: 15px;
+  padding: 2px 10px 10px 20px;
+  color: rgba(255, 255, 255, 0.875);
+}
+
+.enjoy img {
+  width: 100px;
+  height: 80px;
+  display: flex;
+  float: right;
+  margin: 30px 0px 0px 280px;
+}
+
+#arrow{
+  width: 60px;
+  height: 50px;
+  margin: 0px 0px 0px 330px;
+
+}
+
+#enjoy-h1{
+  letter-spacing: 2px;
+}
+
+#screenshot{
+  width: 100px;
+  height: 140px;
+  margin: 0px 0px 0px 330px;
+
+}
+
+#emoji{
+  width: 40px;
+  height:40px;
+  margin: -5px 0px 0px 330px;
+
+}
+
+.frequently{
+  
+}
+
+.question{
+  color: white;
+  padding: 20px 50px 0 80px ;
+  width: 100%;
+}
+
+.question-box{
+  display: flex;
+  align-items: center;
+  background-color: rgb(77, 71, 71);
+  padding: 20px;
+}
+#addition {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  /* float: right; */
+  position: absolute;
+  right: 90px;
+  
+}
+
+.question-box span{
+  font-size: 25px;
+}
+
+.question-box:hover{
+  background-color: rgb(41, 37, 37);
+  transition: all .5s ease;
+}
+
+.ready{
+  color: white;
+  display: flex;
+  justify-content: center;
+  /* word-spacing: 1px; */
+  /* letter-spacing: 1px; */
+  margin-top: 40px;
+  font: 10px;
+}
+
+.title-fillupp {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.title-fillupp input {
+  padding: 13px 310px 13px 7px;
+  background-color: rgba(0, 0, 0, 0.337);
+  color: rgba(255, 255, 255, 0.928);
+  border: 0.5px groove rgb(112, 110, 110);
+}
+
+.startedd {
+  align-items: center;
+  display: flex;
+}
+
+.startedd button {
+  padding: 13px 45px 13px 20px;
+  background-color: red;
+  color: rgba(255, 255, 255, 0.893);
+  border: none;
+  font-size: 18px;
+  position: relative;
+  border-radius: 3px;
+}
+
+.startedd img {
+  position: absolute;
+  margin-left: 120px;
+}
+
+.call{
+  margin: 30px 0px 0px 80px;
+  font-size: 20px;
+}
+
+footer{
+  margin: 20px 0 10px 80px ;
+  display: flex;
+  flex-direction: row;
+  gap: 240px;
+
+}
+
+.info{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  
+}
+
+.info a{
+  color: rgba(255, 255, 255, 0.726);
+
+}
+
+.language1 {
+  display: flex;
+  position: relative;
+  gap: 20px;
+  align-items: center;
+  margin: 40px 0 0 80px;
+}
+
+.language1 select {
+  background-color: transparent;
+  color: white;
+  padding: 5px 15px 5px 25px;
+}
+
+.language1 option {
+  color: black;
+}
+
+.language1 img {
+  position: absolute;
+  padding: 0 0 0 5px;
+}
+
+.last{
+  margin: 20px 0 0 80px;
+  line-height: 53px;
+  color: rgba(255, 255, 255, 0.881);
+
+}
+
+.last u{
+  color: rgb(73, 144, 231);
+}
